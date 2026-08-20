@@ -1,0 +1,6 @@
+{
+  "name": "InsightHub AI: R Decision Support System",
+  "description": "An AI-Driven Decision Support System for Automated Data Analysis and Business Intelligence in R Programming. Capstone project by M Shalini (192311434) and Mukesh G (192321184), Guided by Kumerasen G at SIMATS Engineering, Saveetha Institute of Medical and Technical Sciences.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
